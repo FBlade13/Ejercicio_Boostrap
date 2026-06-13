@@ -1,0 +1,39 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+
+    font-family: Arial, sans-serif;
+}
+
+.tarjeta{
+    width: 350px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+}
+
+.tarjeta:hover{
+    transform: translateY(-10px);
+}
+
+.foto-perfil{
+    height: 300px;
+
+    object-fit: cover;
+}
+
+.btn{
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
